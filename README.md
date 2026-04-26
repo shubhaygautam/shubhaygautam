@@ -1,6 +1,6 @@
 <h1 align="center">Hi there! 👋  I'm Shubhay Gautam </h1>
  <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=FF0000&center=true&lines=Software+Developer;Full+Stack+Web+Developer;Data+Structures+And+Algorithms;1500%2B+Hours+of+Coding+Experience" style="width: 500px;">
+  <img src="https://readme-typing-svg.herokuapp.com?color=FF0000&center=true&lines=Software+Engineer;Agentic+AI+Developer;Generative+AI+Enthusiast;Developing+Multi+State+Agents;Full+Stack+Developer" style="width: 500px;">
   <p align="center"> <img src="https://komarev.com/ghpvc/?username=shubhaygautam&label=Profile%20views&color=0e75b6&style=flat" alt="shubhaygautam" /> </p>
   
 </h1>
@@ -9,13 +9,25 @@
 
 <h2 align="center"> <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture>About Me</h2>
 
-<p align="left">Hey! I'm Shubhay Gautam, a final-year student pursuing my Bachelor of Technology in Information Technology at Jaypee Institute of Information Technology, Noida. 🎓</p>
+<p align="left">
+Hey! I'm <b>Shubhay Gautam</b>, a Software Engineer currently working as a <b>Specialist Programmer (SP) at Infosys</b>, focused on <b>Agentic AI and Generative AI systems</b>.
+</p>
 
-<p align="left">💻 Passionate about coding and eager to dive deep into the world of technology, I'm constantly exploring and learning new technologies to broaden my horizons. From web development to data science, I'm always up for the challenge of mastering new tools and frameworks.</p>
+<p align="left">
+🚀 I specialize in building intelligent, production-ready systems using <b>LangGraph, RAG pipelines, and multi-agent architectures</b> to automate workflows and enhance decision-making.
+</p>
 
-<p align="left">🌟 With a keen eye for innovation and a knack for problem-solving, I thrive in dynamic environments where creativity and collaboration are key. I believe that every line of code is an opportunity to create something impactful and meaningful.</p>
+<p align="left">
+⚙️ I’ve worked on <b>MCP (Model Context Protocol)</b>, <b>A2A (Agent-to-Agent communication)</b>, RAG-based workflows, human-in-the-loop systems, and LLM-powered automation.
+</p>
 
-<p align="left">🚀 Whether it's crafting elegant solutions to complex problems or staying updated with the latest trends in tech, I'm always fueled by a curiosity to push boundaries and achieve excellence.</p>
+<p align="left">
+💡 Previously, I developed enterprise-grade chatbot systems and dashboards, focusing on scalable architectures, reusable components, and real-world impact.
+</p>
+
+<p align="left">
+Always learning, building, and pushing towards creating impactful AI-driven solutions.
+</p>
 
 <p align="left">Let's connect and embark on this exciting journey together! 🚀✨</p>
 
@@ -29,56 +41,108 @@
 
 
 <h2 align="center">Connect with me</h2>
- 
-<p align="center">
-<a href="https://linkedin.com/in/shubhaygautam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shubhaygautam" height="30" width="40" /></a>
-<a href="https://instagram.com/shubhaygautam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shubhaygautam" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/shubhaygautam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="shubhaygautam" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/shubhaygautam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="shubhaygautam" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/shubhaygautam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="shubhaygautam" height="30" width="40" /></a>
-</p>
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none;">
+    <td align="center" style="border: none; padding: 10px;">
+      <a href="https://linkedin.com/in/shubhaygautam" target="_blank">
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="35" width="35"/>
+      </a>
+    </td>
+    <td align="center" style="border: none; padding: 10px;">
+      <a href="https://instagram.com/shubhaygautam" target="_blank">
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="35" width="35"/>
+      </a>
+    </td>
+   <td align="center" style="border: none; padding: 10px;">
+  <a href="https://shubhaygautam.com" target="_blank" style="text-decoration: none; border: none;">
+    <svg viewBox="0 0 100 100" height="35" width="35">
+      <circle cx="50" cy="50" r="50" fill="#1a1a1a"/>
+      <text x="50%" y="55%" text-anchor="middle" fill="#ffffff"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="40" font-weight="bold" dy=".3em">
+        SG
+      </text>
+    </svg>
+  </a>
+</td>
+    <td align="center" style="border: none; padding: 10px;">
+      <a href="https://www.leetcode.com/shubhaygautam" target="_blank">
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="35" width="35"/>
+      </a>
+    </td>
+    <td align="center" style="border: none; padding: 10px;">
+      <a href="https://auth.geeksforgeeks.org/user/shubhaygautam" target="_blank">
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" height="35" width="35"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 <h2 align="center">💻 Tech Stack</h2>
 
-### Programming Languages
+<h3 align="center">🧠 Agentic AI & GenAI</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="120">
+      <img src="https://img.shields.io/badge/LangGraph-1C1C1C?style=for-the-badge&logo=python&logoColor=white" />
+    </td>
+    <td align="center" width="120">
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+    </td>
+    <td align="center" width="120">
+      <img src="https://img.shields.io/badge/RAG-FF6B00?style=for-the-badge&logo=openai&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+    </td>
+    <td align="center" width="120">
+      <img src="https://img.shields.io/badge/FAISS-0052CC?style=for-the-badge&logo=meta&logoColor=white" />
+    </td>
+    <td align="center" width="120">
+      <img src="https://img.shields.io/badge/LiteLLM-000000?style=for-the-badge&logo=openai&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://img.shields.io/badge/MCP-6A5ACD?style=for-the-badge&logo=protocols&logoColor=white" />
+    </td>
+    <td align="center" width="120">
+      <img src="https://img.shields.io/badge/A2A-008080?style=for-the-badge&logo=google&logoColor=white" />
+    </td>
+    <td align="center" width="120">
+      <img src="https://img.shields.io/badge/Prompt%20Engineering-FF4B4B?style=for-the-badge&logo=openai&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">Programming Languages</h3>
+
 <p align="center">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"></a>
+  <img src="https://skillicons.dev/icons?i=cpp,python,javascript" />
 </p>
 
-### Front-end Development
+<h3 align="center">Backend / Frameworks</h3>
+
 <p align="center">
-  <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"><img src="https://www.chartjs.org/media/logo-title.svg" alt="Chart.js" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"></a>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql" />
 </p>
 
-### Back-end Development
+<h3 align="center">Frontend</h3>
+
 <p align="center">
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg" alt="Express.js" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.postman.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"></a>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
 </p>
 
-### Other Tools
+<h3 align="center">Tools & Platforms</h3>
+
 <p align="center">
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="Illustrator" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="Matlab" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="Photoshop" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="40" height="40"></a>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,aws" />
 </p>
 
 
